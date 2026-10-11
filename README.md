@@ -17,8 +17,8 @@
 
 <br><br>
 
-**Student Name:** Garima Jain
-**Enrollment Number:** 240039
+**Student Name:** Diviksha Tak 
+**Enrollment Number:** 240034
 
 <br>
 
